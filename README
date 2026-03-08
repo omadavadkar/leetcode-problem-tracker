@@ -1,0 +1,18 @@
+LeetCode Problem Tracker
+
+LeetCode Problem Tracker is a web-based coding practice management application that helps users keep track of the problems they solve while practicing Data Structures and Algorithms. It allows users to store problem details, mark them as solved or unsolved, and organize their practice efficiently through a simple dashboard interface.
+
+The platform enables users to add new problems with their name, difficulty level (Easy, Medium, Hard), optional problem link, and solving status. All problems are stored in a SQLite database and are displayed in a dynamic table where users can search, filter by difficulty, toggle problem status, and delete entries. The application also displays a solved problems counter to help users track their progress.
+
+It includes:
+✅ Problem creation and storage in SQLite database
+✅ Search and filter functionality for easy navigation
+✅ Status toggle to mark problems as solved or unsolved
+✅ Delete option to manage the problem list
+✅ Responsive dashboard interface
+
+Tech Stack
+
+Frontend: HTML, CSS, JavaScript
+Backend: Python (Flask)
+Database: SQLite

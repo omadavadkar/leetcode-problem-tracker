@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LeetCode Problem Tracker</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+       
+        <header>
+            <h1>LeetCode Tracker</h1>
+            <div class="stats-card">
+                Solved: <span id="solved-count">0</span>
+            </div>
+        </header>
+
+       
+        <div class="card">
+            <form id="problem-form">
+                <div class="form-grid">
+                    <div class="input-group">
+                        <label for="problem-name">Problem Name</label>
+                        <input type="text" id="problem-name" placeholder="e.g. Two Sum" required>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="difficulty">Difficulty</label>
+                        <select id="difficulty" required>
+                            <option value="Easy">Easy</option>
+                            <option value="Medium" selected>Medium</option>
+                            <option value="Hard">Hard</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="problem-link">Link (Optional)</label>
+                        <input type="url" id="problem-link" placeholder="https://leetcode.com/...">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="status">Status</label>
+                        <select id="status">
+                            <option value="Unsolved">Unsolved</option>
+                            <option value="Solved">Solved</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn-primary">Add Problem</button>
+                </div>
+            </form>
+        </div>
+
+ 
+        <div class="controls">
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search problems...">
+            </div>
+            <div class="filter-box">
+                <select id="filter-difficulty">
+                    <option value="All">All Difficulties</option>
+                    <option value="Easy">Easy</option>
+                    <option value="Medium">Medium</option>
+                    <option value="Hard">Hard</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Problem</th>
+                        <th>Difficulty</th>
+                        <th>Status</th>
+                        <th>Link</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="problem-table-body">
+                    
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
